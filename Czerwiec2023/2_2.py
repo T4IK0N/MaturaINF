@@ -16,9 +16,9 @@ def czy_mniejszy(n, s, k1, k2):
     else:
         return False
 
-f1 = open("materialy/DANE_M/slowa1.txt", "r")
-f2 = open("materialy/DANE_M/slowa2.txt", "r")
-f3 = open("materialy/DANE_M/slowa3.txt", "r")
+f1 = open("materialy/slowa1.txt", "r")
+f2 = open("materialy/slowa2.txt", "r")
+f3 = open("materialy/slowa3.txt", "r")
 slowa1 = [line.strip() for line in f1.readlines()]
 slowa2 = [line.strip() for line in f2.readlines()]
 slowa3 = [line.strip() for line in f3.readlines()]

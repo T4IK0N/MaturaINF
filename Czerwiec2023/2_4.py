@@ -39,7 +39,7 @@ def najmniejszy_sufiks(n, s):
 
     return A
 
-with open("materialy/DANE_M/slowa4.txt") as f:
+with open("materialy/slowa4.txt") as f:
     slowa = [line.strip() for line in f.readlines()]
 
     for slowo in slowa:
