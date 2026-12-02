@@ -1,0 +1,22 @@
+7.1
+PC	16
+Phone	2814
+Tablet	267
+
+7.2
+Samsung
+478
+
+7.3
+SWITZERLAND	5,28
+SLOVENIA	4,35
+IRELAND	3,91
+AUSTRIA	3,84
+CZECH REPUBLIC	3,76
+
+7.4
+SELECT firmy.nazwa, Count(instalacje.data_i) as Liczba
+FROM firmy
+INNER JOIN instalacje ON firmy.id_firmy = instalacje.id_firmy
+GROUP BY firmy.nazwa
+ORDER BY Count(instalacje.data_i) DESC;
