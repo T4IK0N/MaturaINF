@@ -6,7 +6,7 @@
 | **Maj 2026** | [`Maj2026`](Maj2026) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | **Czerwiec 2025** | [`Czerwiec2025`](Czerwiec2025) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 |
 | **Maj 2025** | [`Maj2025`](Maj2025) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| **Czerwiec 2024** | [`Czerwiec2024`](Czerwiec2024) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 |
+| **Czerwiec 2024** | [`Czerwiec2024`](Czerwiec2024) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | **Maj 2024** | [`Maj2024`](Maj2024) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | **Czerwiec 2023** | [`Czerwiec2023`](Czerwiec2023) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | **Maj 2023** | [`Maj2023`](Maj2023) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
