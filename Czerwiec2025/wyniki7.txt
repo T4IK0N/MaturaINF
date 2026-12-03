@@ -1,0 +1,39 @@
+7.1
+Marta	Jasczyk	4846
+
+7.2
+id_klienta	imie	nazwisko
+K358	Anna	Dymek
+K151	Anna	Mason
+K052	Anna	Wiatr
+K275	Barbara	Wroblewska
+K045	Grzegorz	Sikora
+K227	Hanna	Mazur
+K224	Krzysztof	Orlik
+K164	Krzysztof	Szostak
+K221	Marcin	Ozga
+K374	Marek	Sitko
+K277	Mateusz	Szymczyk
+K282	Natalia	Kejza
+K137	Natalia	Chwiszczuk
+
+7.3
+1848,6
+
+7.4
+id_fryzjera	imie
+F02	Natalia
+F03	Krzysztof
+F04	Grzegorz
+F07	Kamila
+F08	Aneta
+F10	Bartosz
+F18	Kalina
+
+7.5
+SELECT DISTINCT klienci.id_klienta
+FROM klienci
+JOIN wizyty ON klienci.id_klienta = wizyty.id_klienta
+JOIN fryzjerzy ON fryzjerzy.id_fryzjera = wizyty.id_fryzjera
+JOIN salony ON salony.id_salonu = fryzjerzy.id_salonu
+WHERE salony.nazwa_salonu = "Magnolia";
