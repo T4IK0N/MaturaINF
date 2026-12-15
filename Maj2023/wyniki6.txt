@@ -1,0 +1,20 @@
+6.1
+data	dostawa_malin	dostawa_truskawek	dostawa_porzeczek
+maj	9238	9287	3309
+cze	9485	8916	5081
+lip	11592	11339	10567
+sie	11045	11386	11078
+wrz	6532	7476	6355
+
+6.2
+19
+
+6.3
+malinowo-porzeczkowa	41
+malinowo-truskawkowa	72
+truskawkowo-porzeczkowa	40
+
+6.4
+malinowo-porzeczkowa	18008
+malinowo-truskawkowa	29732
+truskawkowo-porzeczkowa	18382
