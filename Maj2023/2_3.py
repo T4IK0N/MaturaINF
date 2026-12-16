@@ -7,7 +7,7 @@ def binarnie_na_dziesietnie(n): #horner
         wynik = (wynik * 2) + int(n[i])
     return wynik
 
-with open("bin.txt", "r") as f:
+with open("materialy/bin.txt", "r") as f:
     lines = [line.strip() for line in f.readlines()]
     liczba_dziesietnie = 0
     liczba_binarnie = []

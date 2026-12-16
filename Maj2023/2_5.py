@@ -13,11 +13,8 @@ def przesun_binarnie(a):
     a.pop()
     return a
 
-with open("bin.txt", "r") as f:
+with open("materialy/bin.txt", "r") as f:
     lines = [line.strip() for line in f.readlines()]
 
-    with open("wyniki2_5.txt", "w") as p:
-        for i in range(len(lines)):
-            if i != 0:
-                p.write('\n')
-            p.write("".join(xor(lines[i], przesun_binarnie(lines[i]))))
+    for i in range(len(lines)):
+        print("".join(xor(lines[i], przesun_binarnie(lines[i]))))
