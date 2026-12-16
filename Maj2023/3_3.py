@@ -1,4 +1,4 @@
-with open("pi.txt", "r") as f:
+with open("materialy/pi.txt", "r") as f:
     lines = [line.strip() for line in f.readlines()]
     storage = []
     n = len(lines)
@@ -24,4 +24,3 @@ with open("pi.txt", "r") as f:
                 lines[i+5],
             ])
 print(len(storage))
-print(storage)

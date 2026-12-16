@@ -1,4 +1,4 @@
-with open("pi.txt", "r") as f:
+with open("materialy/pi.txt", "r") as f:
     lines = [line.strip() for line in f.readlines()]
     min_fragment = ""
     min_ilosc = -1
