@@ -15,6 +15,7 @@
 | **Maj 2021** | [`Maj2021`](Maj2021) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ |
 | **Czerwiec 2020** | [`Czerwiec2020`](Czerwiec2020) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ |
 | **Podstawowa Maj 2016** | [`PodstawowaMaj2016`](PodstawowaMaj2016) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ |
+| **Rozszerzona 2015** | [`RozszerzonaMaj2015`](RozszerzonaMaj2015) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | **Rozszerzona 2014** | [`RozszerzonaMaj2014`](RozszerzonaMaj2014) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ |
 | **Rozszerzona 2013** | [`RozszerzonaMaj2013`](RozszerzonaMaj2013) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ |
 | **Rozszerzona 2012** | [`RozszerzonaMaj2012`](RozszerzonaMaj2012) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ |
